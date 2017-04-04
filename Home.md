@@ -1,5 +1,5 @@
 # Submitting Contributions to the Project
-Before contributing please review the [contribution guide](../CONTRIBUTING.md).
+Before contributing please review the [contribution guide](../blob/master/CONTRIBUTING.md).
 
 ## Before You Submit Your Pull Request
 * Ensure your commit message is
@@ -15,7 +15,7 @@ Before contributing please review the [contribution guide](../CONTRIBUTING.md).
   `py.test cov=falafel`
 * Run `flake8` in the project root directory to check all files for
   [PEP8](https://www.python.org/dev/peps/pep-0008/) compliance. In falafel
-  project directory the file [.flake8](../.flake8) configures the compliance checks that
+  project directory the file [.flake8](../blob/master/.flake8) configures the compliance checks that
   are performed.
 * Make sure your code is sufficiently documented following the [Sphinx Google
   style](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
@@ -63,7 +63,7 @@ when your request is merged. Upon successful merge the
 topic branch will be removed.
 
 # Checklist for Reviewers
-* Checkout pull request. [See Resources][1]
+* Checkout pull request. [See Resources](1)
 * Remove any pre-existing `.pyc` files from the project directory:
   `find . -name '*.pyc' -delete`.
 * Run tests: `py.test`
