@@ -63,7 +63,7 @@ when your request is merged. Upon successful merge the
 topic branch will be removed.
 
 # Checklist for Reviewers
-* Checkout pull request. [See Resources](1)
+* Checkout pull request. See Resources [1]
 * Remove any pre-existing `.pyc` files from the project directory:
   `find . -name '*.pyc' -delete`.
 * Run tests: `py.test`
