@@ -25,6 +25,13 @@ Before contributing please review the [contribution guide](../blob/master/CONTRI
   * clear description of how to use the code, assuming user has some knowledge
     of the domain; and
   * be clear on what “empty” data (falsey data objects) represents.
+* Check spelling in your documentation and comments:
+  ```bash
+  $ pylint --disable all --enable spelling --spelling-dict en_US --spelling-private-dict-file $HOME/my.dict module_name.py
+  ```
+  You may have to install `pylint`, `python-enchant` and `aspell-en` in order to perform spell check.
+  Also you will want to create your own dictionary (`$HOME/my.dict`) to add words like `redhat` that
+  may not be in the default dictionary.
 * Check your documentation by running the generation script and verifying
   that the generated documentation looks correct and is accurate.
   ```bash
@@ -73,6 +80,8 @@ topic branch will be removed.
   request to perform these tests.
 * Generate the documentation and review the rendered HTML in a browser to check
   for problems.
+* Review code changes/additions to ensure the code follows good coding practices,
+  is maintainable, and is performs the described functions.
 * Review the commit history to determine if the pull request needs to be
   squashed during the merge.
 * Add comments to the merge request if required.
