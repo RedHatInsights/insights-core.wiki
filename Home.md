@@ -27,11 +27,12 @@ Before contributing please review the [contribution guide](../blob/master/CONTRI
   * be clear on what “empty” data (falsey data objects) represents.
 * Check spelling in your documentation and comments:
   ```bash
-  $ pylint --disable all --enable spelling --spelling-dict en_US --spelling-private-dict-file $HOME/my.dict module_name.py
+  $ pylint --disable all --enable spelling --spelling-dict en_US --spelling-private-dict-file $HOME/my.dict module_filename.py
   ```
   You may have to install `pylint`, `python-enchant` and `aspell-en` in order to perform spell check.
   Also you will want to create your own dictionary (`$HOME/my.dict`) to add words like `redhat` that
-  may not be in the default dictionary.
+  may not be in the default dictionary. You may also check your module documentation with
+  `pydoc module_name`.
 * Check your documentation by running the generation script and verifying
   that the generated documentation looks correct and is accurate.
   ```bash
