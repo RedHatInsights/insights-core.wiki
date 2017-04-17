@@ -83,6 +83,8 @@ topic branch will be removed.
   for problems.
 * Review code changes/additions to ensure the code follows good coding practices,
   is maintainable, and is performs the described functions.
+* Check that the specs are in sync with mappers and rules (in rules directory):
+  `$ ../falafel/falafel/tools/generate_api_config.py telemetry.rules.plugins`
 * Review the commit history to determine if the pull request needs to be
   squashed during the merge.
 * Add comments to the merge request if required.
