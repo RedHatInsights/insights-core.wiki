@@ -93,5 +93,5 @@ topic branch will be removed.
 
 # Resources
 
-[1]: Consider using [Hub for Git](https://hub.git.com) to make working with
+[1]: Consider using [Hub for Git](https://hub.github.com) to make working with
 GitHub repos easier.
