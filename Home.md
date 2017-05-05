@@ -12,7 +12,9 @@ Before contributing please review the [contribution guide](../blob/master/CONTRI
 * Run `py.test` to validate your code submission.  Also run tests against any rules
   that are dependent upon your code.
 * Run coverage tests to ensure that you are sufficiently testing your code:
-  `py.test cov=falafel`
+  ```
+  py.test --cov=falafel
+  ```
 * Run `flake8` in the project root directory to check all files for
   [PEP8](https://www.python.org/dev/peps/pep-0008/) compliance. In falafel
   project directory the file [.flake8](../blob/master/.flake8) configures the compliance checks that
@@ -71,6 +73,7 @@ when your request is merged. Upon successful merge the
 topic branch will be removed.
 
 # Checklist for Reviewers
+* Update the branch in Github to ensure it is up-to-date
 * Checkout pull request. See Resources [1]
 * Remove any pre-existing `.pyc` files from the project directory:
   `find . -name '*.pyc' -delete`.
