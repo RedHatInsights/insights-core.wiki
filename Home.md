@@ -76,7 +76,9 @@ topic branch will be removed.
 * Update the branch in Github to ensure it is up-to-date
 * Checkout pull request. See Resources [1]
 * Remove any pre-existing `.pyc` files from the project directory:
-  `find . -name '*.pyc' -delete`.
+  ```bash
+  $ find . -name '*.pyc' -delete
+  ```
 * Run tests: `py.test`
 * Run tests on any projects, such as Red Hat Insights Rules, that depend on this
   project. If the pull request has not been rebased against the `master` branch
@@ -87,7 +89,10 @@ topic branch will be removed.
 * Review code changes/additions to ensure the code follows good coding practices,
   is maintainable, and is performs the described functions.
 * Check that the specs are in sync with mappers and rules (in rules directory):
-  `$ ../falafel/falafel/tools/generate_api_config.py telemetry.rules.plugins`
+  ```bash
+  $ export PYTHONPATH=`pwd`
+  $ ../falafel/falafel/tools/generate_api_config.py telemetry.rules.plugins
+  ```
 * Review the commit history to determine if the pull request needs to be
   squashed during the merge.
 * Add comments to the merge request if required.
