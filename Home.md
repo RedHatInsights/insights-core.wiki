@@ -33,8 +33,7 @@ Before contributing please review the [contribution guide](../blob/master/CONTRI
   ```
   You may have to install `pylint`, `python-enchant` and `aspell-en` in order to perform spell check.
   Also you will want to create your own dictionary (`$HOME/my.dict`) to add words like `redhat` that
-  may not be in the default dictionary. You may also check your module documentation with
-  `pydoc module_name`.
+  may not be in the default dictionary. 
 * Check your documentation by running the generation script and verifying
   that the generated documentation looks correct and is accurate.
   ```bash
@@ -43,6 +42,8 @@ Before contributing please review the [contribution guide](../blob/master/CONTRI
   $ cd _build/html
   $ firefox index.html
   ```
+* You may also check your module documentation with `$ pydoc module_name` and the PEP 257 checking tool
+  described in this [article](http://blog.dolphm.com/pep257-good-python-docstrings-by-example/).
 * If you are exposing an attribute of type `defaultdict` or any other data
   structure that would mutate as a side effect of accessing the object, consider
   converting to a different type, for example `dict`.
