@@ -9,8 +9,7 @@ Before contributing please review the [contribution guide](../blob/master/CONTRI
   [squashed](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History).
 * Include unit tests to cover both positive and negative cases utilizing reasonable
   examples of input data.
-* Run `py.test` to validate your code submission.  Also run tests against any rules
-  that are dependent upon your code.
+* Run `py.test` to validate your code submission.
 * Run coverage tests to ensure that you are sufficiently testing your code:
   ```
   py.test --cov=insights
@@ -81,19 +80,16 @@ topic branch will be removed.
   $ find . -name '*.pyc' -delete
   ```
 * Run tests: `py.test`
-* Run tests on any projects, such as Red Hat Insights Rules, that depend on this
-  project. If the pull request has not been rebased against the `master` branch
-  recently then you may need to locally merge the `master` branch into this pull
-  request to perform these tests.
+* Run coverage tests to determine test coverage for the changed code.  Coverage
+  should be 100% but there may be good reasons why it is not.  Also having 100%
+  coverage does not ensure testing is sufficient so be sure to review the tests.
+  ```bash
+  $ py.test --cov=insights
+  ```
 * Generate the documentation and review the rendered HTML in a browser to check
   for problems.
 * Review code changes/additions to ensure the code follows good coding practices,
   is maintainable, and is performs the described functions.
-* Check that the specs are in sync with mappers and rules (in rules directory):
-  ```bash
-  $ export PYTHONPATH=`pwd`
-  $ ../insights/insights/tools/generate_api_config.py rule.package.plugins
-  ```
 * Review the commit history to determine if the pull request needs to be
   squashed during the merge.
 * Add comments to the merge request if required.
