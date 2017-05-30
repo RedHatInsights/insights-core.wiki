@@ -13,10 +13,10 @@ Before contributing please review the [contribution guide](../blob/master/CONTRI
   that are dependent upon your code.
 * Run coverage tests to ensure that you are sufficiently testing your code:
   ```
-  py.test --cov=falafel
+  py.test --cov=insights
   ```
 * Run `flake8` in the project root directory to check all files for
-  [PEP8](https://www.python.org/dev/peps/pep-0008/) compliance. In falafel
+  [PEP8](https://www.python.org/dev/peps/pep-0008/) compliance. In insights
   project directory the file [.flake8](../blob/master/.flake8) configures the compliance checks that
   are performed.
 * Make sure your code is sufficiently documented following the [Sphinx Google
@@ -92,7 +92,7 @@ topic branch will be removed.
 * Check that the specs are in sync with mappers and rules (in rules directory):
   ```bash
   $ export PYTHONPATH=`pwd`
-  $ ../falafel/falafel/tools/generate_api_config.py telemetry.rules.plugins
+  $ ../insights/insights/tools/generate_api_config.py rule.package.plugins
   ```
 * Review the commit history to determine if the pull request needs to be
   squashed during the merge.
