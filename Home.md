@@ -90,8 +90,8 @@ topic branch will be removed.
   for problems.
 * Review code changes/additions to ensure the code follows good coding practices,
   is maintainable, and is performs the described functions.
-* Make sure only datasources, parsers, combiners, and associated bug fixes will be
-  accepted in PRs to master. *No interface breaking* changes will be allowed as
+* Make sure only datasources, parsers, combiners, and associated bug fixes are
+  accepted in PRs to master. *No interface breaking* changes are allowed as
   part of a regular release.
 * Review the test data and documentation to make sure no sensitive information, 
   e.g. username, password, fqdn or public IP, is included.
