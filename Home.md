@@ -91,7 +91,7 @@ topic branch will be removed.
 * Review code changes/additions to ensure the code follows good coding practices,
   is maintainable, and is performs the described functions.
 * Make sure only datasources, parsers, combiners, and associated bug fixes are
-  accepted in PRs to master. *No interface breaking* changes are allowed as
+  accepted in PRs to master. **No interface breaking** changes are allowed as
   part of a regular release.
 * Review the test data and documentation to make sure no sensitive information, 
   e.g. username, password, fqdn or public IP, is included.
@@ -99,7 +99,7 @@ topic branch will be removed.
   squashed during the merge.
 * Add comments to the merge request if required.
 * Merge the request when all comments have been resolved. Use the option to
-  *Squash and Merge* if the request includes multiple commits.
+  **Squash and Merge** if the request includes multiple commits.
 
 # Resources
 
