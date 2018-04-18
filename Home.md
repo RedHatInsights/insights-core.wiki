@@ -88,6 +88,27 @@ topic branch will be removed.
   ```
 * Generate the documentation and review the rendered HTML in a browser to check
   for problems.
+  * Parsers and combiners should have headings in one of two forms:
+    * For a module containing a single class that rules would use, the heading should be:
+      ```python
+      ParserClass - (file \`\`/path/to/file\`\`|command \`\`/path/to/command with arguments\`\`)
+      ==========================================================================================
+      ```
+    * For a module containing multiple classes that rules would use, the heading should be:
+      ```python
+      Descriptive title for these parsers
+      ===================================
+      
+      This module contains the following parsers:
+
+      ParserClass - (file \`\`/path/to/file\`\`|command \`\`/path/to/command with arguments\`\`)
+      ------------------------------------------------------------------------------------------
+      ParserClass - (file \`\`/path/to/file\`\`|command \`\`/path/to/command with arguments\`\`)
+      ------------------------------------------------------------------------------------------
+      ParserClass - (file \`\`/path/to/file\`\`|command \`\`/path/to/command with arguments\`\`)
+      ------------------------------------------------------------------------------------------
+      ```
+    * This ensures that they are listed consistently in the shared listings.
 * Review code changes/additions to ensure the code follows good coding practices,
   is maintainable, and is performs the described functions.
 * Make sure only datasources, parsers, combiners, and associated bug fixes are
