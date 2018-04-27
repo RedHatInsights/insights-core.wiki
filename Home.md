@@ -72,6 +72,35 @@ need to squash subsequent commits, however multiple commits may be squashed
 when your request is merged. Upon successful merge the
 topic branch will be removed.
 
+## Spec Changes
+
+If you have made any changes or additions to the specs then you will also need to 
+perform some additional steps prior to your PR being merged.  You will need to
+submit a PR to the
+[insights-frontend-assets project](https://github.com/RedHatInsights/insights-frontend-assets)
+with modifications to the `uploader.json` file for your spec changes.
+You will need to follow these steps:
+
+1. Fork and clone https://github.com/redhatinsights/insights-frontend-assets.
+2. Check out `uploader_json` branch.
+3. Make the appropriate change:
+   1. If modifying an existing spec, find the spec in the JSON and modify the command/file.
+   2. If adding a new spec, add a new JSON subdocument to the appropriate section.
+      Make sure the subdocument has the following keys:
+      * "file" for files, or "command" for commands
+      * "pattern": the set of filters, if any.  Must be a list
+      * "symbolic_name": The symbolic name of the corresponding spec
+4. Log in to a RHEL system with insights-client installed.
+5. Copy your modified `uploader.json` to `/etc/insights-client/.cache.json`.
+6. Run as root: `# insights-client --offline --no-gpg`.
+7. Optional: Manually inspect the archive to see if your file is present as expected.
+8. Copy the archive to a location accessible to an insights-core virtualenv.
+9. Run: `$ python -m insights -p <your parser module> -- <path to archive>`.
+   The output should indicate your file/command was passed to your parser.
+10. Optional: Perform further inspection by analyzing parser output.
+11. Once validated, push your changes to a branch on your fork and open
+    a pull request against the `insights-frontend-assets/uploader_json` branch.
+
 # Checklist for Reviewers
 * Update the branch in Github to ensure it is up-to-date
 * Checkout pull request. See Resources [1]
