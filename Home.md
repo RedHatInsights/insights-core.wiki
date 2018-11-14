@@ -34,7 +34,8 @@ Before contributing please review the [contribution guide](../blob/master/CONTRI
   Also you will want to create your own dictionary (`$HOME/my.dict`) to add words like `redhat` that
   may not be in the default dictionary. 
 * Check your documentation by running the generation script and verifying
-  that the generated documentation looks correct and is accurate.
+  that the generated documentation looks correct and is accurate. *Note: Python 2.6 is not supported
+  for Sphinx documentation builds, please use Python 2.7 or greater.*
   ```bash
   $ cd docs
   $ make clean html_debug
